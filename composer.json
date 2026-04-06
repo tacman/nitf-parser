@@ -1,5 +1,5 @@
 {
-  "name": "tacman/ntif-parser",
+  "name": "tacman/nitf-parser",
   "description": "Parse NITF (News Industry Text Format) XML documents into a flat structure for search indexing",
   "type": "library",
   "license": "MIT",
