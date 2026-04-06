@@ -1,0 +1,22 @@
+# PHP
+/vendor/
+/vendor-old/
+.phpunit.result.cache
+*.phpunit*
+
+# Composer
+/composer.lock  # if you don't commit the lock file
+/composer.phar
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.zip
