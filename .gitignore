@@ -4,9 +4,10 @@
 .phpunit.result.cache
 *.phpunit*
 
+
+
 # Composer
-/composer.lock  # if you don't commit the lock file
-/composer.phar
+composer.lock  # if you don't commit the lock file
 
 # IDE
 .idea/
